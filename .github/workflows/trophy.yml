@@ -18,12 +18,13 @@ jobs:
     timeout-minutes: 5
 
     steps:
+      # Configure TROPHY_TOKEN as a repository secret with the read:user scope.
       - name: generate trophy.svg
         uses: Erik-Donath/github-profile-trophy@feature/generate-svg
         with:
           username: ${{ github.repository_owner }}
           file: dist/trophy.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.TROPHY_TOKEN }}
           theme: darkhub
           max-rows: 1
           margin-width: 8
