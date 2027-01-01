@@ -1,29 +1,27 @@
-<h1 align="center">Scope things out!</h1>
-<h3 align="center">Hellow there, I'm <strong>Lauhul Ridwan</strong>, a student from <strong>SMKN 8 Semarang</strong> with a growing curiosity in the world of IT. These repositories contains my learning journey — from simple experiments to functional projects. I believe in learning by doing, and this is where I try, fail, and grow. Feel free to explore or leave feedback. Every little insight counts!</h3>
+<br clear="both">
 
-# 💻 Tech Stack
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-# 📊 GitHub Stats
-![](https://github-readme-stats.vercel.app/api?username=Nextraile&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Nextraile&theme=tokyonight&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Nextraile&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<p data-importer="text" align="center">Building, breaking, and learning. Focused on backend development and system architecture, currently exploring how to wire AI directly into my engineering workflow.</p>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Nextraile&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
+###
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Nextraile&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4)
+<br clear="both">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nextraile/Nextraile/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nextraile/Nextraile/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Nextraile/Nextraile/output/pacman-contribution-graph.svg">
+<div data-importer="stats" align="center">
+  <img src="https://raw.githubusercontent.com/Nextraile/Nextraile/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=github_dark&locale=en&hide_border=true&order=1&custom_title=Digital%20Footprint" height="150" alt="stats graph"  />
+  <img src="https://raw.githubusercontent.com/Nextraile/Nextraile/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=github_dark&hide_border=true&order=2&custom_title=Frequently%20Encountered" height="150" alt="languages graph"  />
+  <img src="https://streak-stats.demolab.com?user=Nextraile&locale=en&mode=daily&theme=github_dark&hide_border=true&border_radius=5&date_format=j%20M%5B%20Y%5D&order=3" height="150" alt="streak graph"  />
+  <img src="https://raw.githubusercontent.com/Nextraile/Nextraile/trophy-output/trophy.svg?theme=darkhub&column=-1&row=1&margin-w=8&margin-h=8&no-bg=true&no-frame=true&order=4" height="150" alt="trophy graph"  />
+  <img src="https://raw.githubusercontent.com/Nextraile/Nextraile/activity-graph-output/activity-graph.svg?radius=16&theme=github-dark&area=true&order=5&custom_title=Days%20I%20Showed%20Up&hide_border=true&hide_title=true" height="300" alt="activity-graph graph"  />
+</div>
+
+###
+
+<br clear="both">
+
+<picture data-importer="pacman">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nextraile/Nextraile/pacman-output/breakout-contribution-graph-dark.svg?game=breakout">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nextraile/Nextraile/pacman-output/breakout-contribution-graph.svg?game=breakout">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Nextraile/Nextraile/pacman-output/breakout-contribution-graph.svg?game=breakout">
 </picture>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-
----
-[![](https://visitcount.itsvg.in/api?id=Nextraile&icon=6&color=0)](https://visitcount.itsvg.in)
-
+###
