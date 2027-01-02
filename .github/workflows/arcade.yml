@@ -1,14 +1,16 @@
 name: Generate arcade animation
 
 on:
-  schedule: # execute every 12 hours
-    - cron: "* */12 * * *"
+  schedule:
+    - cron: "12 */3 * * *"
 
   workflow_dispatch:
 
   push:
     branches:
     - main
+    paths:
+      - ".github/workflows/arcade.yml"
 
 jobs:
   generate:
@@ -31,4 +33,4 @@ jobs:
           target_branch: pacman-output
           build_dir: dist
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN }}
